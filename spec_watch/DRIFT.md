@@ -379,3 +379,6 @@
 
 ## 2026-11-28 — 需人工复核
 - **India Passport** (in_passport): 官方页面 **REMOVED** — HTTP 404 — 官方页面已移除/失效, 需人工核对新 URL (URL: https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf)
+
+## 2026-11-29 — 需人工复核
+- **India OCI** (in_passport_oci): 官方页面 **REMOVED** — HTTP 404 — 官方页面已移除/失效, 需人工核对新 URL (URL: https://ociservices.gov.in/Photo-Spec-FINAL.pdf)
