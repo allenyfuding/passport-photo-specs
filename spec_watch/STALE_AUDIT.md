@@ -1,6 +1,6 @@
 # Spec source / staleness audit
 
-Generated: 2026-12-04
+Generated: 2026-12-05
 Automatic sources: 30
 Specs: 49
 Stale threshold: 60 days
@@ -9,19 +9,19 @@ Stale threshold: 60 days
 
 | id | document | verified_date | age_days | auto_source | source_status | official_url |
 |---|---|---|---:|---|---|---|
-| uz_visa | Uzbekistan Visa | 2026-08-09 | 117 | NO | - | https://evisa.mfa.uz/evisa_en/ |
-| ae_passport | UAE Passport | 2026-08-10 | 116 | NO | - | https://icp.gov.ae/en/ |
-| mm_passport | Myanmar Passport | 2026-08-10 | 116 | NO | - | https://www.immigration.gov.mm/ |
-| sa_passport | Saudi Arabia Passport | 2026-08-10 | 116 | NO | - | https://www.my.gov.sa/ |
-| uz_passport | Uzbekistan Passport | 2026-08-10 | 116 | NO | - | https://evisa.mfa.uz/evisa_en/ |
-| ae_visa | UAE Visa | 2026-08-17 | 109 | NO | - | https://u.ae/en/information-and-services/visa-and-emirates-id |
-| az_visa | Azerbaijan e-Visa | 2026-08-17 | 109 | NO | - | https://evisa.gov.az |
-| eg_visa | Egypt e-Visa | 2026-08-17 | 109 | NO | - | https://visa2egypt.gov.eg |
-| kh_visa | Cambodia e-Visa | 2026-08-17 | 109 | NO | UNREACHABLE | https://www.evisa.gov.kh |
-| mg_visa | Madagascar e-Visa | 2026-08-17 | 109 | NO | - | https://evisamada.gov.mg |
-| om_visa | Oman e-Visa | 2026-08-17 | 109 | NO | - | https://evisa.rop.gov.om |
-| ug_visa | Uganda e-Visa | 2026-08-17 | 109 | NO | - | https://visas.immigration.go.ug |
-| in_dl | India Driving Licence | 2026-08-20 | 106 | NO | - | https://sarathi.parivahan.gov.in/ |
+| uz_visa | Uzbekistan Visa | 2026-08-09 | 118 | NO | - | https://evisa.mfa.uz/evisa_en/ |
+| ae_passport | UAE Passport | 2026-08-10 | 117 | NO | - | https://icp.gov.ae/en/ |
+| mm_passport | Myanmar Passport | 2026-08-10 | 117 | NO | - | https://www.immigration.gov.mm/ |
+| sa_passport | Saudi Arabia Passport | 2026-08-10 | 117 | NO | - | https://www.my.gov.sa/ |
+| uz_passport | Uzbekistan Passport | 2026-08-10 | 117 | NO | - | https://evisa.mfa.uz/evisa_en/ |
+| ae_visa | UAE Visa | 2026-08-17 | 110 | NO | - | https://u.ae/en/information-and-services/visa-and-emirates-id |
+| az_visa | Azerbaijan e-Visa | 2026-08-17 | 110 | NO | - | https://evisa.gov.az |
+| eg_visa | Egypt e-Visa | 2026-08-17 | 110 | NO | - | https://visa2egypt.gov.eg |
+| kh_visa | Cambodia e-Visa | 2026-08-17 | 110 | NO | UNREACHABLE | https://www.evisa.gov.kh |
+| mg_visa | Madagascar e-Visa | 2026-08-17 | 110 | NO | - | https://evisamada.gov.mg |
+| om_visa | Oman e-Visa | 2026-08-17 | 110 | NO | - | https://evisa.rop.gov.om |
+| ug_visa | Uganda e-Visa | 2026-08-17 | 110 | NO | - | https://visas.immigration.go.ug |
+| in_dl | India Driving Licence | 2026-08-20 | 107 | NO | - | https://sarathi.parivahan.gov.in/ |
 
 ## Unsourced (19)
 
@@ -30,7 +30,7 @@ These specs cannot advance their verified_date until a source is registered or a
 - `ae_passport` — UAE Passport — 2026-08-10 — https://icp.gov.ae/en/
 - `ae_visa` — UAE Visa — 2026-08-17 — https://u.ae/en/information-and-services/visa-and-emirates-id
 - `az_visa` — Azerbaijan e-Visa — 2026-08-17 — https://evisa.gov.az
-- `cn_visa_online` — China Visa — 2026-12-04 — https://consular.mfa.gov.cn/VISA/img/zpyq1_zh_CN.f7c96ced.png
+- `cn_visa_online` — China Visa — 2026-12-05 — https://consular.mfa.gov.cn/VISA/img/zpyq1_zh_CN.f7c96ced.png
 - `eg_visa` — Egypt e-Visa — 2026-08-17 — https://visa2egypt.gov.eg
 - `id_evoa` — Indonesia e-VOA — 2026-10-27 — https://evisa.imigrasi.go.id
 - `in_dl` — India Driving Licence — 2026-08-20 — https://sarathi.parivahan.gov.in/
@@ -49,12 +49,12 @@ These specs cannot advance their verified_date until a source is registered or a
 
 ## Automatic sources not OK (9)
 
-- `in_passport_oci` — REMOVED — 2026-12-03
-- `nz_passport` — UNREACHABLE — 2026-12-03
-- `nz_visa_online` — COSMETIC — 2026-12-04
+- `au_passport` — COSMETIC — 2026-12-05
+- `au_visa` — COSMETIC — 2026-12-05
+- `nz_passport` — COSMETIC — 2026-12-05
 - `us_dv_lottery` — UNREACHABLE — 2026-12-02
-- `us_ead` — COSMETIC — 2026-12-04
-- `us_green_card` — COSMETIC — 2026-12-04
+- `us_ead` — COSMETIC — 2026-12-05
+- `us_green_card` — COSMETIC — 2026-12-05
 - `us_passport` — UNREACHABLE — 2026-12-02
 - `vn_passport` — ANOMALY — 2026-10-28
 - `vn_visa` — ANOMALY — 2026-10-28
