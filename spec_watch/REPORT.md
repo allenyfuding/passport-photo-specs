@@ -1,11 +1,11 @@
-# spec_fetch — 最近一次运行: 2026-12-11
+# spec_fetch — 最近一次运行: 2026-12-12
 
-- 完整复核(全部源可达): 是 ✅
-- 本轮刷新核验日期: us_visa, us_green_card, us_ead
+- 完整复核(全部源可达): 否(部分源不可达, 保留各自核验日期)
+- 本轮刷新核验日期: us_green_card, us_ead
 - 连续失败告警阈值: 3 次
 
 - `us_passport`: UNREACHABLE — 核验日期 2026-12-02 (last_checked 2026-12-10)
-- `us_visa`: OK — 核验日期 2026-12-11 (last_checked 2026-12-11)
+- `us_visa`: REMOVED — 核验日期 2026-12-11 (last_checked 2026-12-12)
 - `uk_passport`: OK — 核验日期 2026-12-10 (last_checked 2026-12-10)
 - `uk_visa`: OK — 核验日期 2026-12-10 (last_checked 2026-12-10)
 - `ca_passport`: OK — 核验日期 2026-12-10 (last_checked 2026-12-10)
@@ -19,8 +19,8 @@
 - `india_evisa`: OK — 核验日期 2026-12-10 (last_checked 2026-12-10)
 - `sa_visa`: OK — 核验日期 2026-12-10 (last_checked 2026-12-10)
 - `la_visa`: OK — 核验日期 2026-12-10 (last_checked 2026-12-10)
-- `us_green_card`: COSMETIC — 核验日期 2026-12-11 (last_checked 2026-12-11)
-- `us_ead`: COSMETIC — 核验日期 2026-12-11 (last_checked 2026-12-11)
+- `us_green_card`: OK — 核验日期 2026-12-12 (last_checked 2026-12-12)
+- `us_ead`: OK — 核验日期 2026-12-12 (last_checked 2026-12-12)
 - `us_dv_lottery`: UNREACHABLE — 核验日期 2026-12-02 (last_checked 2026-12-10)
 - `ca_pr_card`: OK — 核验日期 2026-12-10 (last_checked 2026-12-10)
 - `tz_visa`: OK — 核验日期 2026-12-10 (last_checked 2026-12-10)
