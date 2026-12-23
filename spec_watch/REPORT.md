@@ -1,11 +1,11 @@
-# spec_fetch — 最近一次运行: 2026-12-23
+# spec_fetch — 最近一次运行: 2026-12-24
 
 - 完整复核(全部源可达): 否(部分源不可达, 保留各自核验日期)
-- 本轮刷新核验日期: uk_passport, uk_visa, ca_passport, ca_visa, in_evisa, cn_passport, in_passport, au_passport, au_visa, sg_passport, sa_evisa, nz_visa_online, uk_driving_licence, ke_eta, india_evisa, sa_visa, la_visa, us_green_card, us_ead, ca_pr_card, tz_visa
+- 本轮刷新核验日期: us_green_card, us_ead
 - 连续失败告警阈值: 3 次
 
 - `us_passport`: UNREACHABLE — 核验日期 2026-12-17 (last_checked 2026-12-23)
-- `us_visa`: UNREACHABLE — 核验日期 2026-12-15 (last_checked 2026-12-23)
+- `us_visa`: UNREACHABLE — 核验日期 2026-12-15 (last_checked 2026-12-24)
 - `uk_passport`: OK — 核验日期 2026-12-23 (last_checked 2026-12-23)
 - `uk_visa`: OK — 核验日期 2026-12-23 (last_checked 2026-12-23)
 - `ca_passport`: COSMETIC — 核验日期 2026-12-23 (last_checked 2026-12-23)
@@ -19,8 +19,8 @@
 - `india_evisa`: COSMETIC — 核验日期 2026-12-23 (last_checked 2026-12-23)
 - `sa_visa`: OK — 核验日期 2026-12-23 (last_checked 2026-12-23)
 - `la_visa`: OK — 核验日期 2026-12-23 (last_checked 2026-12-23)
-- `us_green_card`: COSMETIC — 核验日期 2026-12-23 (last_checked 2026-12-23)
-- `us_ead`: COSMETIC — 核验日期 2026-12-23 (last_checked 2026-12-23)
+- `us_green_card`: COSMETIC — 核验日期 2026-12-24 (last_checked 2026-12-24)
+- `us_ead`: COSMETIC — 核验日期 2026-12-24 (last_checked 2026-12-24)
 - `us_dv_lottery`: UNREACHABLE — 核验日期 2026-12-02 (last_checked 2026-12-23)
 - `ca_pr_card`: COSMETIC — 核验日期 2026-12-23 (last_checked 2026-12-23)
 - `tz_visa`: OK — 核验日期 2026-12-23 (last_checked 2026-12-23)
