@@ -445,3 +445,6 @@
 
 ## 2026-12-24 — 需人工复核
 - **US Visa (DS-160)** (us_visa): 已连续 **18** 次不可达 (最近: RuntimeError; RuntimeError; RuntimeError; RuntimeError) — 保留核验日期 2026-12-15, 需检查网络/代理
+
+## 2026-12-25 — 需人工复核
+- **US Visa (DS-160)** (us_visa): 已连续 **21** 次不可达 (最近: RuntimeError; RuntimeError; RuntimeError; RuntimeError) — 保留核验日期 2026-12-15, 需检查网络/代理
