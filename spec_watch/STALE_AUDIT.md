@@ -1,6 +1,6 @@
 # Spec source / staleness audit
 
-Generated: 2026-12-25
+Generated: 2026-12-26
 Automatic sources: 30
 Specs: 49
 Stale threshold: 60 days
@@ -9,19 +9,19 @@ Stale threshold: 60 days
 
 | id | document | verified_date | age_days | auto_source | source_status | official_url |
 |---|---|---|---:|---|---|---|
-| uz_visa | Uzbekistan Visa | 2026-08-09 | 138 | NO | - | https://evisa.mfa.uz/evisa_en/ |
-| ae_passport | UAE Passport | 2026-08-10 | 137 | NO | - | https://icp.gov.ae/en/ |
-| mm_passport | Myanmar Passport | 2026-08-10 | 137 | NO | - | https://www.immigration.gov.mm/ |
-| sa_passport | Saudi Arabia Passport | 2026-08-10 | 137 | NO | - | https://www.my.gov.sa/ |
-| uz_passport | Uzbekistan Passport | 2026-08-10 | 137 | NO | - | https://evisa.mfa.uz/evisa_en/ |
-| ae_visa | UAE Visa | 2026-08-17 | 130 | NO | - | https://u.ae/en/information-and-services/visa-and-emirates-id |
-| az_visa | Azerbaijan e-Visa | 2026-08-17 | 130 | NO | - | https://evisa.gov.az |
-| eg_visa | Egypt e-Visa | 2026-08-17 | 130 | NO | - | https://visa2egypt.gov.eg |
-| kh_visa | Cambodia e-Visa | 2026-08-17 | 130 | NO | UNREACHABLE | https://www.evisa.gov.kh |
-| mg_visa | Madagascar e-Visa | 2026-08-17 | 130 | NO | - | https://evisamada.gov.mg |
-| om_visa | Oman e-Visa | 2026-08-17 | 130 | NO | - | https://evisa.rop.gov.om |
-| ug_visa | Uganda e-Visa | 2026-08-17 | 130 | NO | - | https://visas.immigration.go.ug |
-| in_dl | India Driving Licence | 2026-08-20 | 127 | NO | - | https://sarathi.parivahan.gov.in/ |
+| uz_visa | Uzbekistan Visa | 2026-08-09 | 139 | NO | - | https://evisa.mfa.uz/evisa_en/ |
+| ae_passport | UAE Passport | 2026-08-10 | 138 | NO | - | https://icp.gov.ae/en/ |
+| mm_passport | Myanmar Passport | 2026-08-10 | 138 | NO | - | https://www.immigration.gov.mm/ |
+| sa_passport | Saudi Arabia Passport | 2026-08-10 | 138 | NO | - | https://www.my.gov.sa/ |
+| uz_passport | Uzbekistan Passport | 2026-08-10 | 138 | NO | - | https://evisa.mfa.uz/evisa_en/ |
+| ae_visa | UAE Visa | 2026-08-17 | 131 | NO | - | https://u.ae/en/information-and-services/visa-and-emirates-id |
+| az_visa | Azerbaijan e-Visa | 2026-08-17 | 131 | NO | - | https://evisa.gov.az |
+| eg_visa | Egypt e-Visa | 2026-08-17 | 131 | NO | - | https://visa2egypt.gov.eg |
+| kh_visa | Cambodia e-Visa | 2026-08-17 | 131 | NO | UNREACHABLE | https://www.evisa.gov.kh |
+| mg_visa | Madagascar e-Visa | 2026-08-17 | 131 | NO | - | https://evisamada.gov.mg |
+| om_visa | Oman e-Visa | 2026-08-17 | 131 | NO | - | https://evisa.rop.gov.om |
+| ug_visa | Uganda e-Visa | 2026-08-17 | 131 | NO | - | https://visas.immigration.go.ug |
+| in_dl | India Driving Licence | 2026-08-20 | 128 | NO | - | https://sarathi.parivahan.gov.in/ |
 
 ## Unsourced (19)
 
@@ -47,15 +47,13 @@ These specs cannot advance their verified_date until a source is registered or a
 - `uz_passport` — Uzbekistan Passport — 2026-08-10 — https://evisa.mfa.uz/evisa_en/
 - `uz_visa` — Uzbekistan Visa — 2026-08-09 — https://evisa.mfa.uz/evisa_en/
 
-## Automatic sources not OK (11)
+## Automatic sources not OK (9)
 
 - `et_visa` — ANOMALY — 2026-12-16
-- `in_evisa` — COSMETIC — 2026-12-25
-- `india_evisa` — COSMETIC — 2026-12-25
-- `nz_passport` — UNREACHABLE — 2026-12-22
+- `nz_passport` — COSMETIC — 2026-12-26
 - `us_dv_lottery` — UNREACHABLE — 2026-12-02
-- `us_ead` — COSMETIC — 2026-12-25
-- `us_green_card` — COSMETIC — 2026-12-25
+- `us_ead` — COSMETIC — 2026-12-26
+- `us_green_card` — COSMETIC — 2026-12-26
 - `us_passport` — UNREACHABLE — 2026-12-17
 - `us_visa` — UNREACHABLE — 2026-12-15
 - `vn_passport` — ANOMALY — 2026-10-28
