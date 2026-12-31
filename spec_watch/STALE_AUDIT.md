@@ -1,6 +1,6 @@
 # Spec source / staleness audit
 
-Generated: 2026-12-30
+Generated: 2026-12-31
 Automatic sources: 30
 Specs: 49
 Stale threshold: 60 days
@@ -9,26 +9,26 @@ Stale threshold: 60 days
 
 | id | document | verified_date | age_days | auto_source | source_status | official_url |
 |---|---|---|---:|---|---|---|
-| uz_visa | Uzbekistan Visa | 2026-08-09 | 143 | NO | - | https://evisa.mfa.uz/evisa_en/ |
-| ae_passport | UAE Passport | 2026-08-10 | 142 | NO | - | https://icp.gov.ae/en/ |
-| mm_passport | Myanmar Passport | 2026-08-10 | 142 | NO | - | https://www.immigration.gov.mm/ |
-| sa_passport | Saudi Arabia Passport | 2026-08-10 | 142 | NO | - | https://www.my.gov.sa/ |
-| uz_passport | Uzbekistan Passport | 2026-08-10 | 142 | NO | - | https://evisa.mfa.uz/evisa_en/ |
-| ae_visa | UAE Visa | 2026-08-17 | 135 | NO | - | https://u.ae/en/information-and-services/visa-and-emirates-id |
-| az_visa | Azerbaijan e-Visa | 2026-08-17 | 135 | NO | - | https://evisa.gov.az |
-| eg_visa | Egypt e-Visa | 2026-08-17 | 135 | NO | - | https://visa2egypt.gov.eg |
-| kh_visa | Cambodia e-Visa | 2026-08-17 | 135 | NO | UNREACHABLE | https://www.evisa.gov.kh |
-| mg_visa | Madagascar e-Visa | 2026-08-17 | 135 | NO | - | https://evisamada.gov.mg |
-| om_visa | Oman e-Visa | 2026-08-17 | 135 | NO | - | https://evisa.rop.gov.om |
-| ug_visa | Uganda e-Visa | 2026-08-17 | 135 | NO | - | https://visas.immigration.go.ug |
-| in_dl | India Driving Licence | 2026-08-20 | 132 | NO | - | https://sarathi.parivahan.gov.in/ |
-| id_evoa | Indonesia e-VOA | 2026-10-27 | 64 | NO | ANOMALY | https://evisa.imigrasi.go.id |
-| my_evisa | Malaysia e-Visa | 2026-10-27 | 64 | NO | ANOMALY | https://malaysiavisa.imi.gov.my/evisa/assets/images/samples/sample-passport-photo-req.png |
-| my_passport | Malaysia Passport | 2026-10-27 | 64 | NO | REMOVED | https://www.imi.gov.my/wp-content/uploads/2026/06/Saiz_Gambar_Pasport.jpg |
-| mm_visa | Myanmar e-Visa | 2026-10-28 | 63 | NO | - | https://evisa.moip.gov.mm/ |
-| sg_visa_online | Singapore Visa (online photo) | 2026-10-28 | 63 | NO | - | https://www.ica.gov.sg/photo-guidelines |
-| vn_passport | Vietnam Passport | 2026-10-28 | 63 | optional | ANOMALY | https://hochieu.xuatnhapcanh.gov.vn/faces/faq.jspx |
-| vn_visa | Vietnam e-Visa | 2026-10-28 | 63 | optional | ANOMALY | https://evisa.gov.vn/e-visa/foreigners |
+| uz_visa | Uzbekistan Visa | 2026-08-09 | 144 | NO | - | https://evisa.mfa.uz/evisa_en/ |
+| ae_passport | UAE Passport | 2026-08-10 | 143 | NO | - | https://icp.gov.ae/en/ |
+| mm_passport | Myanmar Passport | 2026-08-10 | 143 | NO | - | https://www.immigration.gov.mm/ |
+| sa_passport | Saudi Arabia Passport | 2026-08-10 | 143 | NO | - | https://www.my.gov.sa/ |
+| uz_passport | Uzbekistan Passport | 2026-08-10 | 143 | NO | - | https://evisa.mfa.uz/evisa_en/ |
+| ae_visa | UAE Visa | 2026-08-17 | 136 | NO | - | https://u.ae/en/information-and-services/visa-and-emirates-id |
+| az_visa | Azerbaijan e-Visa | 2026-08-17 | 136 | NO | - | https://evisa.gov.az |
+| eg_visa | Egypt e-Visa | 2026-08-17 | 136 | NO | - | https://visa2egypt.gov.eg |
+| kh_visa | Cambodia e-Visa | 2026-08-17 | 136 | NO | UNREACHABLE | https://www.evisa.gov.kh |
+| mg_visa | Madagascar e-Visa | 2026-08-17 | 136 | NO | - | https://evisamada.gov.mg |
+| om_visa | Oman e-Visa | 2026-08-17 | 136 | NO | - | https://evisa.rop.gov.om |
+| ug_visa | Uganda e-Visa | 2026-08-17 | 136 | NO | - | https://visas.immigration.go.ug |
+| in_dl | India Driving Licence | 2026-08-20 | 133 | NO | - | https://sarathi.parivahan.gov.in/ |
+| id_evoa | Indonesia e-VOA | 2026-10-27 | 65 | NO | ANOMALY | https://evisa.imigrasi.go.id |
+| my_evisa | Malaysia e-Visa | 2026-10-27 | 65 | NO | ANOMALY | https://malaysiavisa.imi.gov.my/evisa/assets/images/samples/sample-passport-photo-req.png |
+| my_passport | Malaysia Passport | 2026-10-27 | 65 | NO | REMOVED | https://www.imi.gov.my/wp-content/uploads/2026/06/Saiz_Gambar_Pasport.jpg |
+| mm_visa | Myanmar e-Visa | 2026-10-28 | 64 | NO | - | https://evisa.moip.gov.mm/ |
+| sg_visa_online | Singapore Visa (online photo) | 2026-10-28 | 64 | NO | - | https://www.ica.gov.sg/photo-guidelines |
+| vn_passport | Vietnam Passport | 2026-10-28 | 64 | optional | ANOMALY | https://hochieu.xuatnhapcanh.gov.vn/faces/faq.jspx |
+| vn_visa | Vietnam e-Visa | 2026-10-28 | 64 | optional | ANOMALY | https://evisa.gov.vn/e-visa/foreigners |
 
 ## Unsourced (19)
 
@@ -54,13 +54,16 @@ These specs cannot advance their verified_date until a source is registered or a
 - `uz_passport` — Uzbekistan Passport — 2026-08-10 — https://evisa.mfa.uz/evisa_en/
 - `uz_visa` — Uzbekistan Visa — 2026-08-09 — https://evisa.mfa.uz/evisa_en/
 
-## Automatic sources not OK (8)
+## Automatic sources not OK (11)
 
 - `et_visa` — ANOMALY — 2026-12-16
+- `in_passport_oci` — REMOVED — 2026-12-30
 - `nz_passport` — UNREACHABLE — 2026-12-27
+- `nz_visa_online` — UNREACHABLE — 2026-12-30
+- `sg_passport` — COSMETIC — 2026-12-31
 - `us_dv_lottery` — UNREACHABLE — 2026-12-02
-- `us_ead` — COSMETIC — 2026-12-30
-- `us_green_card` — COSMETIC — 2026-12-30
+- `us_ead` — COSMETIC — 2026-12-31
+- `us_green_card` — COSMETIC — 2026-12-31
 - `us_passport` — UNREACHABLE — 2026-12-17
 - `vn_passport` — ANOMALY — 2026-10-28
 - `vn_visa` — ANOMALY — 2026-10-28
